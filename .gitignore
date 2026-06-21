@@ -26,8 +26,8 @@ fred_api_key.txt
 .ipynb_checkpoints/
 *.ipynb
 
-# Claude Code local settings (personal machine config, not shared)
-.claude/settings.local.json
+# Claude Code (personal workflow tooling, not part of the analysis)
+.claude/
 
 # Editor / IDE
 .vscode/
