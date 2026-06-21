@@ -1,0 +1,3 @@
+feature,rf_importance,xgb_importance
+inflation_gap,0.9579525185158293,0.79502153
+output_gap,0.04204748148417077,0.20497845
